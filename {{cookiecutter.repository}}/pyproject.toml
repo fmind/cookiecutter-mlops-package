@@ -135,7 +135,7 @@ invalid-frozen-dataclass-subclass = "ignore" # ty reads frozen Pydantic models a
 invalid-type-form = "ignore" # pandera typed Series / dynamic type forms
 not-subscriptable = "ignore" # optional dynamic MLflow attributes
 possibly-missing-submodule = "ignore" # lazily-loaded mlflow.* submodules
-unresolved-attribute = "ignore" # dynamic attributes on MLflow/pandera objects
+missing-attribute = "ignore" # dynamic attributes on MLflow/pandera objects
 
 [tool.pytest.ini_options]
 addopts = [
