@@ -99,7 +99,7 @@ Keep the template in sync with the reference implementation, [mlops-python-packa
 
 ## Contributions
 
-We welcome [contributions](https://github.com/fmind/cookiecutter-mlops-package/blob/main/CODE_OF_CONDUCT.md) to enhance this [Cookiecutter template](https://cookiecutter.readthedocs.io/) for generating MLOps projects.
+We welcome [contributions](https://github.com/fmind/.github/blob/main/CONTRIBUTING.md) to enhance this [Cookiecutter template](https://cookiecutter.readthedocs.io/) for generating MLOps projects.
 
 Feel free to open [issues](https://github.com/fmind/cookiecutter-mlops-package/issues) or [pull requests](https://github.com/fmind/cookiecutter-mlops-package/pulls) for any improvements, bug fixes, or feature requests.
 
